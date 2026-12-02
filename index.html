@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Weather app</title>
+
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Weather App</h1>
+  </header>
+
+  <main>
+
+    <section class="search-form">
+      <h2>How's the sky looking today?</h2>
+      <form id="city-search">
+        <input type="text" id="city-input" placeholder="Search for a city,eg,New York">
+        <button type="submit">Search Weather</button>
+      </form>
+      <p id="loadingMessage"></p>
+    </section>
+
+    <div class="dashboard">
+
+      <div class="leftColumn">
+
+        <section class="units">
+          <h2 class="unitHeading">Units</h2>
+
+          <div class="temp-units">
+            <h3>Temperature</h3>
+            <label>
+              <input type="radio" name="temperature" value="celsius" checked>
+              Celsius (°C)
+            </label>
+
+            <label>
+              <input type="radio" name="temperature" value="fahrenheit">
+              Fahrenheit (°F)
+            </label>
+          </div>
+
+          <div class="wind-units">
+            <h3>Wind Speed</h3>
+            <label>
+              <input type="radio" name="wndspd" value="kmh" checked>
+              Km/h
+            </label>
+            <label>
+              <input type="radio" name="wndspd" value="mph">
+              Mph
+            </label>
+          </div>
+
+          <div class="precipitation">
+            <h3>Precipitation</h3>
+            <label>
+              <input type="radio" name="prcptn" value="mm" checked>
+              Millimeters (mm)
+            </label>
+
+            <label>
+              <input type="radio" name="prcptn" value="inch">
+              Inches (in)
+            </label>
+          </div>
+        </section>
+
+        <section class="current-weather">
+          <h2 id="city-name">City Name</h2>
+          <div class="geninfo">
+            <p id="temperature">--</p>
+            <p id="currentWeather">--</p>
+            <p id="currentWeatherIcon"> </p>
+          </div>
+
+          <section class="weather-metrics">
+            <div class="metric">
+              <h3>Feels like</h3>
+              <p id="feels-like">--</p>
+            </div>
+
+            <div class="metric">
+              <h3>Humidity</h3>
+              <p id="humidity">--</p>
+            </div>
+
+            <div class="metric">
+              <h3>Wind</h3>
+              <p id="wind">--</p>
+            </div>
+
+            <div class="metric">
+              <h3>Precipitation</h3>
+              <p id="precipitation">--</p>
+            </div>
+          </section>
+        </section>
+
+      </div>
+
+      <div class="rightColumn">
+
+        <section class="daily-forecast">
+          <h2>Daily forecast</h2>
+          <div id="daily-container"></div>
+        </section>
+
+        <section class="hourly-forecast">
+          <h2>Hourly forecast</h2>
+
+          <div class="hourly-wrapper">
+            <button type="button" id="scroll-left" class="scroll-btn" aria-label="Scroll hourly forecast left">
+              &#10094;
+            </button>
+
+            <div id="hourly-container"></div>
+
+            <button type="button" id="scroll-right" class="scroll-btn" aria-label="Scroll hourly forecast right">
+              &#10095;
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Abhigyan Chakraborty</a>.
+  </footer>
+
+</body>
+</html>
